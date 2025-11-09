@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>MAIN</title>
+  </head>
+  <body class="bg-black flex items-center justify-center min-h-screen">
+    <div class="min-w-40 min-h-20 bg-green-100 p-4 flex flex-col gap-2">
+      <div>
+        <img id="img" class="w-64" />
+      </div>
+      <div>
+        <button class="bg-black text-white p-2 rounded-md" id="prevButton">prev</button>
+        <button class="bg-black text-white p-2 rounded-md" id="nextButton">next</button>
+        <button class="bg-black text-white p-2 rounded-md" id="deleteButton">delete</button>
+      </div>
+      <div>
+        <input type="text" placeholder="Please add an image..." id="input">
+        <button class="bg-black text-white p-2 rounded-md" id="addButton">Add</button>
+      </div>
+    </div>
+  </body>
+  <script src="./index.js"></script>
+</html>
